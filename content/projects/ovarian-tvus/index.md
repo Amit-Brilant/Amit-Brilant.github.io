@@ -1,6 +1,6 @@
 ---
 title: Ovarian Carcinoma Diagnosis from Transvaginal Ultrasound
-summary: M.Sc. thesis. A three-stage computer-vision pipeline that triages transvaginal ultrasound, localises the lesion, and classifies it as benign or malignant by fusing CNN embeddings with morphological features. 0.952 accuracy and 0.964 AUC at the patient level. Code and dataset are public.
+summary: M.Sc. thesis, published in PLOS Digital Health (2026). A three-stage computer-vision pipeline that triages transvaginal ultrasound, localises the lesion, and classifies it as benign or malignant by fusing CNN embeddings with morphological features. 0.952 accuracy and 0.964 AUC at the patient level. Code and dataset are public.
 date: 2026-09-01
 
 authors:
@@ -25,7 +25,7 @@ layout: showcase
 showcase_title: Detection and Diagnosis of Ovarian Carcinoma from Complex Cysts Using Computer Vision and Ultrasound Imaging
 showcase_authors: Amit Brilant
 showcase_affiliation: Ben-Gurion University of the Negev &nbsp;·&nbsp; in collaboration with Meir Medical Center
-showcase_venue: M.Sc. Thesis &nbsp;·&nbsp; Advisors Prof. Ofer Hadar and Prof. Oshrit Hoffer &nbsp;·&nbsp; September 2026
+showcase_venue: M.Sc. Thesis &nbsp;·&nbsp; Advisors Prof. Ofer Hadar and Prof. Oshrit Hoffer &nbsp;·&nbsp; September 2026<br>Published in <a href="https://doi.org/10.1371/journal.pdig.0001890" target="_blank" rel="noopener"><em>PLOS Digital Health</em></a>, December 2026 &nbsp;·&nbsp; Co-first author
 showcase_teaser: pipeline.png
 showcase_teaser_alt: Three-stage pipeline from ultrasound image through triage, lesion detection and benign versus malignant classification
 showcase_teaser_caption: A patient is called by the majority vote of their frames.
@@ -34,6 +34,9 @@ showcase_teaser_caption: A patient is called by the majority vote of their frame
 showcase_stack: ["Python", "PyTorch", "EfficientNet-B7", "YOLOv8", "Segment Anything (SAM)", "XGBoost", "scikit-learn", "Optuna", "SHAP", "Grad-CAM", "OpenCV", "pytest"]
 
 showcase_buttons:
+  - name: Paper
+    url: https://doi.org/10.1371/journal.pdig.0001890
+    icon: link
   - name: Code
     url: https://github.com/Amit-Brilant/ovarian-cancer-tvus-pipeline
     icon: github
@@ -56,7 +59,7 @@ highlights:
     text: De-identified images, annotations, clinical variables, partitions and trained weights, published under CC BY 4.0.
 
 acknowledgements:
-  - <strong>Acknowledgements.</strong> Supervised by Prof. Ofer Hadar and Prof. Oshrit Hoffer (Ben-Gurion University of the Negev). Clinical data from Meir Medical Center.
+  - <strong>Acknowledgements.</strong> Supervised by Prof. Ofer Hadar (Ben-Gurion University of the Negev) and Prof. Oshrit Hoffer (Afeka Tel Aviv Academic College of Engineering). Clinical data from Meir Medical Center.
   - This work is for research purposes only. It is not a clinical device.
 ---
 
@@ -148,3 +151,12 @@ A medical imaging result without its boundary conditions is not a result.
   not be read as a screening result
 - Postmenopausal women only. No physical-scale calibration, so geometric descriptors are
   relative within this cohort. Doppler vascularity is not modelled
+
+## Citation
+
+Aviv O\*, **Brilant A\***, Hoffer O, Vetcher O, Yitzhak S, Ghanayem N, Markovitch O, Hadar O.
+Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound
+in postmenopausal women. *PLOS Digital Health* 5(12): e0001890, 2026.
+[doi.org/10.1371/journal.pdig.0001890](https://doi.org/10.1371/journal.pdig.0001890)
+
+\* Equal contribution, shared first authorship.

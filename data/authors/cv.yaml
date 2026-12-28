@@ -41,7 +41,7 @@ education:
     start: 2023-12-01
     end: 2026-09-30
     summary: |
-      - Thesis: *Detection and Diagnosis of Ovarian Carcinoma from Complex Cysts Using Computer Vision and Ultrasound Imaging*, in collaboration with Meir Medical Center. Paper under journal review.
+      - Thesis: *Detection and Diagnosis of Ovarian Carcinoma from Complex Cysts Using Computer Vision and Ultrasound Imaging*, in collaboration with Meir Medical Center. Published in [PLOS Digital Health](https://doi.org/10.1371/journal.pdig.0001890) (2026).
       - Advisors: Prof. Ofer Hadar and Prof. Oshrit Hoffer.
       - Focus: computer vision, machine and deep learning, image processing.
   - degree: B.Sc. Medical Engineering
