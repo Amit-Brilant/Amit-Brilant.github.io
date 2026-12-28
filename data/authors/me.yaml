@@ -32,6 +32,10 @@ links:
     url: https://github.com/Amit-Brilant
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/amitbrilant/
+  - icon: custom/google-scholar
+    url: https://scholar.google.com/citations?user=EOIhHI8AAAAJ
+  - icon: custom/orcid
+    url: https://orcid.org/0009-0006-0347-1707
   - icon: at-symbol
     url: 'mailto:amitbrilant@gmail.com'
 
