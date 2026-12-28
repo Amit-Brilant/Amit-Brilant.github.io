@@ -59,7 +59,7 @@ highlights:
     text: De-identified images, annotations, clinical variables, partitions and trained weights, published under CC BY 4.0.
 
 acknowledgements:
-  - <strong>Acknowledgements.</strong> Supervised by Prof. Ofer Hadar and Prof. Oshrit Hoffer (Ben-Gurion University of the Negev). Clinical data from Meir Medical Center.
+  - <strong>Acknowledgements.</strong> Supervised by Prof. Ofer Hadar (Ben-Gurion University of the Negev) and Prof. Oshrit Hoffer (Afeka Tel Aviv Academic College of Engineering). Clinical data from Meir Medical Center.
   - This work is for research purposes only. It is not a clinical device.
 ---
 
