@@ -63,8 +63,8 @@ sections:
         <div class="project-body">
         <h3><a href="projects/ovarian-tvus/">Ovarian Carcinoma Diagnosis from Transvaginal Ultrasound</a></h3>
         <p class="project-meta">M.Sc. thesis, with Meir Medical Center · 2026</p>
-        <p class="project-desc">Three-stage computer-vision pipeline: EfficientNet-B7 triage, YOLOv8 lesion localisation, and benign vs malignant classification fusing CNN embeddings with Segment Anything shape features. <strong>0.952 accuracy, 0.964 AUC</strong> at the patient level.</p>
-        <p class="project-links"><a href="projects/ovarian-tvus/">Project page</a> · <a href="https://github.com/Amit-Brilant/ovarian-cancer-tvus-pipeline" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.20383744" target="_blank" rel="noopener">Dataset</a></p>
+        <p class="project-desc">Three-stage computer-vision pipeline: EfficientNet-B7 triage, YOLOv8 lesion localisation, and benign vs malignant classification fusing CNN embeddings with Segment Anything shape features. <strong>0.952 accuracy, 0.964 AUC</strong> at the patient level. Published in <em>PLOS Digital Health</em>.</p>
+        <p class="project-links"><a href="projects/ovarian-tvus/">Project page</a> · <a href="https://doi.org/10.1371/journal.pdig.0001890" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/Amit-Brilant/ovarian-cancer-tvus-pipeline" target="_blank" rel="noopener">Code</a> · <a href="https://doi.org/10.5281/zenodo.20383744" target="_blank" rel="noopener">Dataset</a></p>
         </div>
         </article>
         <article class="project-card">
